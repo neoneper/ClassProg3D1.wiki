@@ -16,7 +16,11 @@
 
 `ImageIO.write(outImage, "jpg",new File("metroid_smooth.jpg"));`
 
-Observe na imagem abaixo todos os metodos até o momento de detecção de bordas disponíveis para o metodo Convolve.
+Os atuais metodos para suvisamento de imagens são:
+- BOXBLUR
+- CROSSBLUR
+- SHARPBLUR
+- GAUSIANBLUR
 
 _Note: Você também pode utilizar um Kernel customizado, apenas passando o kernel como parâmetro da função Convolve, Ex:_
 
@@ -33,4 +37,4 @@ _Note: Você também pode utilizar um Kernel customizado, apenas passando o kern
 
 `BufferedImage outImage =  imageOperation.Convolve(inImage, Kernel_BoxBlur );`
 
-![](https://docs.google.com/uc?id=1SnpUkruPrkCswqtn9nhwznQIwM8rZTWD)
+![](https://docs.google.com/uc?id=112KOJhosMloK5VpJGSfWSlKU9ui4n-q8)
