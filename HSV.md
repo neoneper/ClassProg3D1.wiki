@@ -15,3 +15,5 @@ _HSV é a abreviatura para o sistema de cores formadas pelas componentes hue (ma
 - Valor (brilho): Define o brilho da cor esse valor é normalizado de 0 a 1, mas nesta biblioteca você poderá utilizar o intervalo -1 a 1 pois o valor zero será o brilho atual da imagem.
 
 `BufferedImage outImage =  imageOperation.BRIGHTNESS(inImage, 1.0f);`
+
+id=10G-qcEPLBCc5NsJozhtFzK29OjwnK9Hv
