@@ -6,11 +6,11 @@
 
 > Carregando imagem para manipulação
 
-BufferedImage inImage = ImageIO.read(new File( "puppy.jpg"));
+`BufferedImage inImage = ImageIO.read(new File( "puppy.jpg"));`
 
-`Criando imagem pixalate`
+> Criando imagem pixalate
 
-BufferedImage outImage =  imageOperation.Pixelate(inImage,7);
+`BufferedImage outImage =  imageOperation.Pixelate(inImage,7);`
 
 Pronto. A Imagem de saída agora já esta em pixels. 
 Também é possivel aidicional combinações de efeitos caso haja necessidade. Abaixo segue a continuação do exemplo, utilizando o efeito de convolução por kernel SHARPEN, para deixar a imagem mais nítida
