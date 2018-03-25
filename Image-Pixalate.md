@@ -13,6 +13,7 @@
 `BufferedImage outImage =  imageOperation.Pixelate(inImage,7);`
 
 Pronto. A Imagem de saída agora já esta em pixels. 
+Observe que que o tamanho do pixel foi setado no parâmetro com o valor 7. Para pixels maiores basta aumentar este valor para o desejado.
 Também é possivel aidicional combinações de efeitos caso haja necessidade. Abaixo segue a continuação do exemplo, utilizando o efeito de convolução por kernel SHARPEN, para deixar a imagem mais nítida
 
 > Aplicando Kernel Sharpen
