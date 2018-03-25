@@ -16,4 +16,4 @@ _HSV é a abreviatura para o sistema de cores formadas pelas componentes hue (ma
 
 `BufferedImage outImage =  imageOperation.BRIGHTNESS(inImage, 1.0f);`
 
-id=10G-qcEPLBCc5NsJozhtFzK29OjwnK9Hv
+![](https://docs.google.com/uc?id=10G-qcEPLBCc5NsJozhtFzK29OjwnK9Hv)
