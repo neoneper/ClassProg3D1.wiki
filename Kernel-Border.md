@@ -14,7 +14,7 @@
 
 > Salvando nova Imagem:
 
-`ImageIO.write(outImage, "jpg",new File("metroid_laplace_d.jpg"));`
+`ImageIO.write(outImage, "jpg",new File("metroid_prewitt.jpg"));`
 
 Observe na imagem abaixo todos os metodos até o momento de detecção de bordas disponíveis para o metodo Convolve.
 
