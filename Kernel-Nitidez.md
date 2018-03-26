@@ -1,4 +1,5 @@
 # MELHORANDO NITIDEZ DA IMAGEM COM A CONVOLUÇÃO DE KERNEL
+[Ver o script do Exercício:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade2/Exercicio1_Sharpen.java)
 
 > Inicializando objeto que me permite trabalhar com convolução e efeitos visuais na imagem origem:
 
