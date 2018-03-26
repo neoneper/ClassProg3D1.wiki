@@ -1,4 +1,5 @@
 # COMO TROCAR A PALETA DE CORES DA MINHA IMAGEM?
+[Ver o script da atividade:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade1/Atividade1.java)
 
 Primeiramente é necessário ter uma lista contendo todas cores em Hexadecimal que você deseja utilizar para a substituição. Para este exemplo a seguinte paleta foi utilizada:
 
@@ -36,4 +37,4 @@ Abaixo exemplo de como finalizar sua imagem:
 
 ![](https://docs.google.com/uc?id=1bRwnf6KnkCWMrYgakZf1plA_DHMlqTp_)
 
-[Clique aqui para ver o script demonstração:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade1/Atividade1.java)
+
