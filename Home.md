@@ -26,9 +26,16 @@ Todas as atividades feitas em sala de aula bem como passadas pelo BlackBoard est
 [https://github.com/neoneper/ClassProg3D1/tree/master/src/br/pucpr](https://github.com/neoneper/ClassProg3D1/tree/master/src/br/pucpr)
 
 #WIKI PAGES:
+
 [HSV](https://github.com/neoneper/ClassProg3D1/wiki/HSV)
+
 [PIXALATE](https://github.com/neoneper/ClassProg3D1/wiki/Image-Pixalate)
+
 [BORDERS](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Border)
+
 [SHARP](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Nitidez)
+
 [BLUR](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Smooth)
+
 [PALLET](https://github.com/neoneper/ClassProg3D1/wiki/Pallet-Colors-Change)
+
