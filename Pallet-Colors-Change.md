@@ -1,6 +1,6 @@
 # COMO TROCAR A PALETA DE CORES DA MINHA IMAGEM?
 
-Primeiramente é necessário ter uma lista contendo todas cores em Hexadecimal que você deseja utilizar para a subistituição. Para este exemplo a seguinte paleta foi utilizada:
+Primeiramente é necessário ter uma lista contendo todas cores em Hexadecimal que você deseja utilizar para a substituição. Para este exemplo a seguinte paleta foi utilizada:
 
  public static int[] pallete48 = {  //pinterest
 
@@ -36,3 +36,4 @@ Abaixo exemplo de como finalizar sua imagem:
 
 ![](https://docs.google.com/uc?id=1bRwnf6KnkCWMrYgakZf1plA_DHMlqTp_)
 
+[Clique aqui para ver o script demonstração:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade1/Atividade1.java)
