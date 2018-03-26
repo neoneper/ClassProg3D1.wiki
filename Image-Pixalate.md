@@ -33,3 +33,5 @@ No exemplo abaixo modificaremos apenas o Brilho, mas também e possível modific
 `ImageIO.write(outImage, "jpg",new File("puppy2.jpg"));`
 
 ![](https://docs.google.com/uc?id=1-XNsEudz14nD_eKd0VTLDQl9Wx5SCl3I)
+
+# [HOME](https://github.com/neoneper/ClassProg3D1/wiki)
