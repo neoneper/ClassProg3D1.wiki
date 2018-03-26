@@ -1,4 +1,5 @@
 # DEIXANDO A IMAGEM COM PIXELS GRANDES
+[Ver o script da Atividade:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade2/Atividade2.java)
 
 > Inicializando objeto que me permite trabalhar com convolução e efeitos visuais na imagem origem
 
