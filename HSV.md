@@ -1,6 +1,7 @@
 # HUE - SATURATION E BRIGHTNESS
 [Ver o script do exercício:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade2/Exercicio2_HSV.java)
-_HSV é a abreviatura para o sistema de cores formadas pelas componentes hue (matiz), saturation (saturação) e value (valor). O HSV também é conhecido como HSB (hue, saturation e brightness — matiz, saturação e brilho, respectivamente). Esse sistema de cores define o espaço de cor conforme descrito abaixo, utilizando seus três parâmetros:_
+
+HSV é a abreviatura para o sistema de cores formadas pelas componentes hue (matiz), saturation (saturação) e value (valor). O HSV também é conhecido como HSB (hue, saturation e brightness — matiz, saturação e brilho, respectivamente). Esse sistema de cores define o espaço de cor conforme descrito abaixo, utilizando seus três parâmetros:_
 
 `BufferedImage outImage =  imageOperation.HSV(inImage,0f,0,0.3f);`
 
