@@ -1,4 +1,5 @@
 # DETECTANDO BORDAS COM A CONVOLUÇÃO DE KERNEL
+[Ver o script da Atividade:](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade2/Exercicio1_sobel.java)
 
 > Inicializando objeto que me permite trabalhar com convolução e efeitos visuais na imagem origem:
 
