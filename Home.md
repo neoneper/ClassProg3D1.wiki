@@ -25,7 +25,7 @@ Contém todas as classes da biblioteca para trabalhar com manipulação de Buffe
 Todas as atividades feitas em sala de aula bem como passadas pelo BlackBoard estão sendo armazenadas em:
 [https://github.com/neoneper/ClassProg3D1/tree/master/src/br/pucpr](https://github.com/neoneper/ClassProg3D1/tree/master/src/br/pucpr)
 
-#WIKI PAGES:
+# FEATURES:
 
 [HSV](https://github.com/neoneper/ClassProg3D1/wiki/HSV)
 Manipulando Hue, Saturation e Brightness da imagem;
