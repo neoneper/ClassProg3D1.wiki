@@ -34,3 +34,5 @@ _Note: Você também pode utilizar um Kernel customizado, apenas passando o kern
 `BufferedImage outImage =  imageOperation.Convolve(inImage, Kernel_BoxBlur );`
 
 ![](https://docs.google.com/uc?id=1SnpUkruPrkCswqtn9nhwznQIwM8rZTWD)
+
+# [HOME](https://github.com/neoneper/ClassProg3D1/wiki)
