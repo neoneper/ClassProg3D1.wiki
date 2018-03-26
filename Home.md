@@ -44,3 +44,5 @@ Usando Kernel de Suavização
 
 [PALLET](https://github.com/neoneper/ClassProg3D1/wiki/Pallet-Colors-Change)
 Modificando Paletas de cores
+
+#[HOME](https://github.com/neoneper/ClassProg3D1/wiki)
