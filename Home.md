@@ -28,14 +28,19 @@ Todas as atividades feitas em sala de aula bem como passadas pelo BlackBoard est
 #WIKI PAGES:
 
 [HSV](https://github.com/neoneper/ClassProg3D1/wiki/HSV)
+Manipulando Hue, Saturation e Brightness da imagem;
 
 [PIXALATE](https://github.com/neoneper/ClassProg3D1/wiki/Image-Pixalate)
+Aplicando Pixelate á Imagem.
 
 [BORDERS](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Border)
+Usando Kernel de bordas.
 
 [SHARP](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Nitidez)
+Usando Kernel de nitidez
 
 [BLUR](https://github.com/neoneper/ClassProg3D1/wiki/Kernel-Smooth)
+Usando Kernel de Suavização
 
 [PALLET](https://github.com/neoneper/ClassProg3D1/wiki/Pallet-Colors-Change)
-
+Modificando Paletas de cores
