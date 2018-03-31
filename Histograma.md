@@ -1,4 +1,6 @@
 # COMO GERAR HISTOGRAMAS?
+[Ver o Script do Exercicio](https://github.com/neoneper/ClassProg3D1/blob/master/src/br/pucpr/atividade3/Exercicio1_histogram.java)
+
 O histograma é uma tabela que relaciona a cor do pixel, com a quantidade de vezes que um pixel daquela cor aparece na imagem.
 A análise do histograma nos dá uma noção de onde aplicar o algoritmo de threshold (limiarização) para obter o melhor Resultado possível.
 
