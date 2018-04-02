@@ -29,14 +29,8 @@ Tenha em mente que equalizar cada canal RGB individualmente geraria uma imagem c
 
 O resultado é o seguinte:
 
-![LaraCroft](https://docs.google.com/uc?id=1CIdnF-Or3CA0G6PEvYzsiEx4ui105R3H)
+![LaraCroft](https://docs.google.com/uc?id=1ld9Og-Kk2D1DqNzzjVJRsdLMXMAFb1iV)
 
-Os experimentos utilizando a equalização do RGB resultaram em:
+Testes realizados com outra Imagem
 
-![LaraCroft](https://docs.google.com/uc?id=1XVYn5iRy5Of3EE2KIFGYgIi9fQC6Xf9_)
-
-E os experimentos utilizando o HSV para equalização resultaram em um efeito bem legal, parcido
-com efeitos de Negativo:
-
-![Experiencia](https://docs.google.com/uc?id=1aCKtLOL1_uVaFLKdLF-zCKCuFso2l-pe)
-
+![LaraCroft](https://docs.google.com/uc?id=1rXYskTVcXlZyJs9yu0anB0wt1_fnS_DN)
